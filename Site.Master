@@ -1,0 +1,167 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="SmartCampusCompanion.Site" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Smart Campus Companion</title>
+
+    <style>
+      body {
+    font-family: 'Segoe UI';
+    margin: 0;
+    background: #f5f7fa;
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(90deg,#0072ff,#00c6ff);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Menu */
+
+.menu {
+    background: #111827;
+    padding: 0;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 18px 25px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #00c6ff;
+    color: black;
+    border-radius: 5px;
+}
+
+/* Main Content */
+
+.content {
+    padding: 30px;
+    min-height: 500px;
+}
+
+/* Card Design */
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+/* Welcome Text */
+
+.title {
+    font-size: 42px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 20px;
+}
+
+/* Image Banner */
+
+.banner {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+.footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 18px;
+}
+
+/* Buttons */
+
+input[type=submit], button {
+    background: #0072ff;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type=submit]:hover {
+    background: #0056cc;
+}
+
+/* Textbox */
+
+input[type=text],
+input[type=password] {
+    width: 250px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Table */
+
+table td {
+    padding: 10px;
+}
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+
+<form id="form1" runat="server">
+
+    <div class="header">
+        Smart Campus Companion
+    </div>
+
+    <div class="menu">
+        <a href="Home.aspx">Home</a>
+        <a href="Register.aspx">Register</a>
+        <a href="Events.aspx">Events</a>
+        <a href="Upload.aspx">Upload Notes</a>
+        <a href="About.aspx">About</a>
+        <a href="Contact.aspx">Contact</a>
+    </div>
+
+    <div class="content">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+    </div>
+
+    <div class="footer">
+        © 2026 Smart Campus Companion
+    </div>
+
+</form>
+</body>
+</html>

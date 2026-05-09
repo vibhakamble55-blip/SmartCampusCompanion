@@ -1,0 +1,15 @@
+﻿<Advertisements>
+
+	<Ad>
+		<ImageUrl>Images/ad1.jpg</ImageUrl>
+		<NavigateUrl>https://www.microsoft.com</NavigateUrl>
+		<AlternateText>Workshop</AlternateText>
+	</Ad>
+
+	<Ad>
+		<ImageUrl>Images/ad2.jpg</ImageUrl>
+		<NavigateUrl>https://www.google.com</NavigateUrl>
+		<AlternateText>Seminar</AlternateText>
+	</Ad>
+
+</Advertisements>
